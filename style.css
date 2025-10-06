@@ -1,0 +1,19 @@
+.Homework{
+    width:450px;
+    border:2px groove gray;
+    background-color: gray;
+    text-align:center;
+}
+.Slika{
+    width:100%;
+}
+
+.klik{
+    background-color: black;
+    color:white;
+    padding:12px;
+    margin-bottom:10px;
+}
+
+
+
